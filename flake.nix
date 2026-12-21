@@ -1,6 +1,4 @@
 {
-  description = "...";
-
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
@@ -15,10 +13,12 @@
       # NixOS configuration entrypoint
       # Available through 'nixos-rebuild --flake .#your-hostname'
       nixosConfigurations = {
-        abel = nixpkgs.lib.nixosSystem {
+        swat = nixpkgs.lib.nixosSystem {
           specialArgs = { inherit inputs; };
-          # > Our main nixos configuration file <
-          modules = [ ./nixos/configuration.nix ];
+          modules = [
+            # > Our main nixos configuration file <
+            ./nixos/configuration.nix
+          ];
         };
       };
     };
