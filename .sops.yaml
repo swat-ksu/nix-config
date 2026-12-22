@@ -1,0 +1,8 @@
+keys:
+  - &bradley age1pxrm0tqwwp6ex2rke40t3dmzdn20032eye6zzu3m2nhj8c50rqsqw7hnwf
+
+creation_rules:
+  - path_regex: secrets/[^/]+\.(yaml|json|env|ini)$
+    key_groups:
+      - age:
+          - *bradley
