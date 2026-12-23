@@ -72,7 +72,7 @@
       initialPassword = "4";
       openssh.authorizedKeys.keys = [
         # TODO: Add your SSH public key(s) here, if you plan on using SSH to connect
-        "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDR1DxsxUW3sLaouLR4mnL8k3wxNzAnmOIx7okM5c48gyLO/o78mUJ/xgE6U5jNl+LKRluLBRN59SHI16ooiHSQOJhyJVjCUlAntYxxzDOBht1sJfz9fxsVeOfaNBENsY2hKlW5PX3IQy2PfJRf7VSZC+oYcfIjmVuCGRocGxSgJ8rFj85I1upeWp8Ak+C8V+3elBfHLAHtxIbi5ByV17DUWlM98klAKOVmqEvO+Aaec2O2eyh+jTwyjkwIiRbEBizFQFRM7rnHcHUmfOUMWG7Sp1ue77CNa+Xip/N0bo5TkOXmxbKsAf4Mw71PoEv8F5Gj+Zhsa8YKT6X4Vy98684ByiHFYVY/XYrVpYr3jWV8BGVStMg9PnpiJ0FQjYpRiDtClK08MbkTjDkJw4Fss7A4+dU4m7CRrWLCh5mPpfBDEX9txemD5We9D/ZTL9/Gvnd8Ce6RACVFg6MuaOwYlHbcHiol4qZa9IOugiwDMJikEPP8ABuiakV72ORxOXDSvRU= bradley@Bradleys-MacBook-Air.local"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO2qzssuNq1tajpsGGBev6COc3N6+WbM5Qk9d6TK+vea bradley@Bradleys-MacBook-Air.local"
       ];
     };
   };
@@ -86,6 +86,7 @@
       PermitRootLogin = "no";
       # Opinionated: use keys only.
       PasswordAuthentication = false;
+      KbdInteractiveAuthentication = false;
     };
   };
 
