@@ -6,18 +6,15 @@ Testing grounds...
 
 Make a new [age](https://github.com/filosottile/age) key to get copied over to the new machine.
 
-```bash
-nix shell nixpkgs#age nixpkgs#sops
+> `nix shell nixpkgs#age nixpkgs#sops` or install age and sops using your package manager.
 
+```bash
 files=$(mktemp -d)
 
 mkdir -p "$files/var/lib/sops-nix"
 
 key="$files/var/lib/sops-nix/key.txt"
 age-keygen -o "$key"
-
-echo "New public key:"
-age-keygen -y "$key"
 ```
 
 Add the new machine's generated public key to `.sops.yaml`. Update the encryption keys and verify decryption with the new key works.
