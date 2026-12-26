@@ -51,6 +51,8 @@
       openssh.authorizedKeys.keys = [
         # TODO: Add your SSH public key(s) here, if you plan on using SSH to connect
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO2qzssuNq1tajpsGGBev6COc3N6+WbM5Qk9d6TK+vea bradley@Bradleys-MacBook-Air.local"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPS6RMO9mF7JYwQ6cWmozVvs0GfnQmSrhsbwSMsJf8Rw avalsch@pm.me"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFkBa8xtxWSlPamdQTlpoF2P0DUx9xo1pwPuvlZC0dfA btm74@DESKTOP-02IL8UH"
       ];
     };
   };
